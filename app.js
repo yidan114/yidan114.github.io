@@ -14,6 +14,9 @@ function render(){
 $('#filters').onclick=e=>{if(e.target.tagName==='BUTTON'){cat=[...e.currentTarget.children].indexOf(e.target);render();$('#filters').children[cat].focus()}};
 $('#language').onclick=()=>{zh=!zh;render()};
 function route(){
+ const note=[...document.querySelectorAll('.journal details')].find(e=>'#'+e.id===location.hash);
+ if(note && !note.open){note.open=true;note.scrollIntoView()}
+
  const i=films.findIndex(f=>location.hash==='#film-'+f[0]);
  if(i<0){origin=location.hash;active='';if(dlg.open)dlg.close();video.pause();video.removeAttribute('src');video.load();document.title='Yidan Kong — Video Essays & Short Films';return}
  const f=films[i],n=f[0],next=films[n==='opening'?2:(i+1)%(films.length-1)],excerpt=n!=='columbia';
