@@ -1,0 +1,51 @@
+const $=s=>document.querySelector(s), grid=$('#grid'), dlg=$('#screen'), video=$('video');
+let zh=false, cat=0, track,active='', origin='';
+const labels=[['All','Art & culture','Film & TV','Music'],['全部','艺术与文化','影视','音乐']];
+const tr=(en,cn)=>zh?cn:en;
+const title=f=>f[zh?4:3];
+const copy=[...document.querySelectorAll('[data-cn]')].map(e=>[e,e.innerHTML]);
+function render(){
+ document.documentElement.lang=tr('en','zh');
+ for(const [e,html] of copy)e.innerHTML=zh?e.dataset.cn:html;
+ $('#language').textContent=tr('中文','EN');
+ $('#filters').innerHTML=labels[+zh].map((l,i)=>'<button aria-pressed="'+(cat===i)+'">'+l+'</button>').join('');
+ grid.innerHTML=films.slice(1).filter(f=>!cat||f[1]===cat).map(f=>'<a class="card" href="#film-'+f[0]+'"><span class="still"><img src="media/'+f[0]+'.jpg" loading="lazy" alt=""><span class="play" aria-hidden="true">▶</span></span><span class="meta">'+labels[+zh][f[1]]+'<span>'+tr('Excerpt','节选')+' · '+f[2]+'</span></span><h3>'+title(f)+'</h3></a>').join('');
+}
+$('#filters').onclick=e=>{if(e.target.tagName==='BUTTON'){cat=[...e.currentTarget.children].indexOf(e.target);render();$('#filters').children[cat].focus()}};
+$('#language').onclick=()=>{zh=!zh;render()};
+function route(){
+ const i=films.findIndex(f=>location.hash==='#film-'+f[0]);
+ if(i<0){origin=location.hash;active='';if(dlg.open)dlg.close();video.pause();video.removeAttribute('src');video.load();document.title='Yidan Kong — Video Essays & Short Films';return}
+ const f=films[i],n=f[0],next=films[(i+1)%films.length];
+ if(active===n)return;
+ active=n;
+ $('#share').hidden=location.protocol==='file:';
+ $('#share').textContent=tr('Copy film link ↗','复制影片链接 ↗');
+ $('#share').onclick=async()=>{
+   const url=location.href;
+   try{await navigator.clipboard.writeText(url);if(active===n)$('#share').textContent=tr('Link copied ✓','链接已复制 ✓')}
+   catch{window.prompt(tr('Copy this link','复制下方链接'),url)}
+ };
+ video.setAttribute('aria-label',title(f));
+ $('#title').textContent=title(f);
+ document.title=title(f)+' — Yidan Kong';
+ $('#kind').textContent=tr(i?'Excerpt':'Full film',i?'节选':'完整影片')+' · '+f[2]+' · '+tr('Mandarin / EN subs','中文原声 / 英文字幕');
+ $('#desc').textContent=f[zh?6:5];
+ $('#role').textContent=tr('My role · '+(i?'Research, writing, narration & editing':'Filming, writing, narration & editing'),i?'负责调研、文案、配音与剪辑':'负责拍摄、文案、配音与剪辑');
+ $('#credits').hidden=!!i;
+ $('#next').textContent=tr('Next · ','下一部 · ')+title(next)+' →';
+ $('#next').onclick=()=>location.replace('#film-'+next[0]);
+ if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
+ loadFilm(n);video.poster='media/'+n+'.jpg';
+ if(track){track.mode='hidden';for(const c of Array.from(track.cues||[]))track.removeCue(c);track.mode='disabled'}
+ if(subs[n]){
+ if(!track)track=video.addTextTrack('subtitles','English','en');
+ track.mode='showing';
+ for(const [a,b,t] of subs[n]){const c=new VTTCue(a,b,t);track.addCue(c)}
+ }
+ if(video.getAttribute('src'))video.play().catch(()=>{});
+}
+function closeFilm(){history.replaceState(null,'',location.pathname+location.search+origin);route()}
+dlg.oncancel=e=>{e.preventDefault();closeFilm()};$('#close').onclick=closeFilm;
+dlg.onclick=e=>{if(e.target===dlg)closeFilm()};
+window.addEventListener('hashchange',route);render();route();
