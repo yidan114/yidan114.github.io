@@ -30,3 +30,15 @@ dialog{border:0;padding:0;background:var(--paper);color:var(--ink);width:min(93v
 #filters{flex-wrap:wrap;row-gap:4px}
 @media(max-width:960px){.heading{flex-direction:column;align-items:start;gap:12px}}
 @media(max-width:680px){.pair{grid-template-columns:1fr;gap:32px}.pair .still{height:56vw}.pair a:last-child .still{height:44vw}.lead h1{font-size:clamp(38px,10vw,60px);margin-bottom:25px}.lead h1 em{display:block}#filters{column-gap:14px}#about img{width:68%}.card .meta{margin-top:12px}}
+
+#essays{border-top:1px solid var(--hair);padding:clamp(32px,4vw,66px) 0;scroll-margin-top:14px}
+.readings{display:grid;grid-template-columns:1fr 1fr;margin-top:32px}
+.readings article{display:flex;flex-direction:column;align-items:start;scroll-margin-top:25px}
+.readings article:first-child{padding-right:4vw}
+.readings article+article{padding-left:4vw;border-left:1px solid var(--hair)}
+.readings .meta,.readings a{color:var(--rust)}
+.readings h3{margin:12px 0 22px;text-wrap:balance}
+.readings p{max-width:61ch;margin-bottom:1em;font-size:clamp(16px,1.17vw,19px)}
+.readings a{margin-top:auto;padding-top:8px;border-bottom:1px solid;font-size:14px}
+@media(max-width:760px){.readings{display:block}.readings article:first-child{padding-right:0}.readings article+article{margin-top:32px;padding:32px 0 0;border:0;border-top:1px solid var(--hair)}}
+@media(max-width:390px){nav{gap:8px}.brand{font-size:19px}#language{padding-left:7px}}
