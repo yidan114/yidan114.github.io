@@ -14,8 +14,8 @@ function render(){
 $('#filters').onclick=e=>{if(e.target.tagName==='BUTTON'){cat=[...e.currentTarget.children].indexOf(e.target);render();$('#filters').children[cat].focus()}};
 $('#language').onclick=()=>{zh=!zh;render()};
 function route(){
- const note=[...document.querySelectorAll('.journal details')].find(e=>'#'+e.id===location.hash);
- if(note && !note.open){note.open=true;note.scrollIntoView()}
+ const note=[...document.querySelectorAll('.journal details, #process details')].find(e=>'#'+e.id===location.hash);
+ if(note){note.open=true;note.scrollIntoView()}
 
  const i=films.findIndex(f=>location.hash==='#film-'+f[0]);
  if(i<0){origin=location.hash;active='';if(dlg.open)dlg.close();video.pause();video.removeAttribute('src');video.load();document.title='Yidan Kong — Film Essays & Exhibition Proposals';return}
@@ -38,7 +38,7 @@ function route(){
  document.title=title(f)+' — Yidan Kong';
  $('#kind').textContent=tr(excerpt?'Excerpt':'Full film',excerpt?'节选':'完整影片')+' · '+f[2]+' · '+tr('Mandarin / EN subs','中文原声 / 英文字幕');
  $('#desc').textContent=f[zh?6:5];
- $('#role').textContent=tr('My role · '+(excerpt?'Research, writing, narration & editing':'Filming, writing, narration & editing'),excerpt?'负责调研、文案、配音与剪辑':'负责拍摄、文案、配音与剪辑');
+ $('#role').textContent=tr('Direction and narration by Yidan Kong · Made with ChatGPT and Codex','策划、导演与旁白 · Yidan Kong ｜ 协作工具 · ChatGPT、Codex');
  $('#credits').hidden=excerpt;
  $('#next').textContent=tr('Next · ','下一部 · ')+title(next)+' →';
  $('#next').onclick=()=>location.replace('#film-'+next[0]);
