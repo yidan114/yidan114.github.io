@@ -72,17 +72,21 @@ header nav{width:100%;justify-content:space-between;font-size:14px}
 #edit-arrival p+p{margin-top:.8em}
 :lang(zh) .entry-points p,:lang(zh) #edit-arrival p{line-height:1.65}
 @media(max-width:760px){.entry-points,#edit-arrival{grid-template-columns:1fr;gap:22px}.entry-points p{font-size:18px;margin:6px 0 9px}}
+#paris-study{border-top:1px solid var(--hair);padding:1.75rem 0;scroll-margin-top:110px}
+#paris-study h3{font:clamp(25px,2.6vw,40px)/1.2 var(--serif);color:var(--rust);margin:12px 0}
+#paris-study p+p{margin-top:1em}#paris-study a{display:inline-block;color:var(--rust);text-decoration:underline;text-underline-offset:4px;margin-top:14px;font-size:16px}
+@media(max-width:800px){#curatorial .notebook{grid-template-columns:1fr}#paris-study{display:block}}
 </style>
 </head><body>
 <header><a class="brand" href="#top">Yidan Kong</a><nav><a href="#essays" data-cn="手记">Notes</a><a href="#process" data-cn="流程">Process</a><a href="#work" data-cn="影像">Films</a><a href="#curatorial" data-cn="策展">Curatorial</a><a href="#about" data-cn="关于我">About</a><a href="mailto:kongyidan1@gmail.com" data-cn="联系 ↗">Contact ↗</a><button id="language">中文</button></nav></header>
 <main id="top">
 <section class="lead" aria-labelledby="focus">
-<div class="meta"><i></i><span data-cn="纽约 · 影像与策展研究 · 中文原声，英文字幕">New York &nbsp; / &nbsp; Research &amp; Visual Storytelling &nbsp; / &nbsp; Mandarin with English subtitles</span></div>
+<div class="meta"><i></i><span data-cn="纽约 · 影像与策展研究 · 中文原声，英文字幕">New York &nbsp; / &nbsp; Curatorial Research &amp; Film Essays &nbsp; / &nbsp; Mandarin with English subtitles</span></div>
 <h1 id="focus" data-cn="影像随笔与<em>策展构想</em>">Film essays <em>&amp; exhibition proposals</em></h1>
 <div class="entry-points">
-<article><span class="meta" data-cn="人物志　/　Jenny">Character study　/　Jenny</span>
-<p data-cn="看 Jenny 给演员讲戏，能判断她的才华。看她失去导演席后怎样对待作品和团队，才知道她有多爱这部电影。">Watch Jenny direct her actors to see her talent. Watch how she treats the film and its crew after losing the director’s chair to see how much she loves the work.</p>
-<a href="#note-jenny" data-cn="读 Jenny 人物志 ↗">Read the Jenny study ↗</a></article>
+<article><span class="meta" data-cn="策展构想　/　那些我们曾误解的女性">Exhibition proposal　/　Women We Misunderstood</span>
+<p data-cn="同一场对话，两条参观路线。先听 Bette，再听 Tina。走完第二条路，你会改掉自己刚写的展签里的哪个词？">One conversation, two routes. Hear Bette first, then Tina. After the second walk, which word would you change on the label you just wrote?</p>
+<a href="#concept-women" data-cn="走进这份展览构想 ↗">Explore the two routes ↗</a></article>
 <article><span class="meta" data-cn="一人剧组　/　AI 协作">A crew of one　/　AI workflow</span>
 <p data-cn="不到三周，我发布了 20 条视频。我和 ChatGPT 推敲论点和旁白，用 Codex 试剪，再从观众的角度决定每个镜头留多久。">I published 20 videos in under three weeks. I tested arguments and narration with ChatGPT, built rough cuts with Codex and watched each version to judge how long a viewer needs with each shot.</p>
 <a href="#process" data-cn="看完整制作流程 ↗">Explore the production process ↗</a></article>
@@ -120,10 +124,10 @@ header nav{width:100%;justify-content:space-between;font-size:14px}
 <p data-cn="为了弄清电影怎样让相遇和失去同时发生，我查了大量幕后资料，再回看片尾的拥抱。编剧让露易丝在听到表白时说起怀念，导演和演员让这句怀念落在眼前的人身上，剪辑师把相隔多年的两次拥抱接在一起。观众在同一个动作里经历了两个时间。">I read extensively about the production and went back to the final embraces. The script gives Louise a line about missing someone at the very moment he declares his love. Direction and performance anchor that longing in the person in front of her. The editor joins two embraces years apart. We experience two moments in a single gesture.</p>
 <a href="#film-arrival" data-cn="看两次拥抱的片段 · 00:22 ↗">Watch the two embraces · 00:22 ↗</a></div></details>
 <details id="note-projection">
-<summary><span class="meta" data-cn="04　大都会博物馆 · 看展手记">04 / At the Met · Projection</span><span class="question" data-cn="当现实中的美国显得不够“美国”，投射就暴露了。">Projection gives itself away when America feels insufficiently American.</span></summary>
+<summary><span class="meta" data-cn="04　大都会博物馆 · 看展手记">04 / At the Met · Projection</span><span class="question" data-cn="一个社会对异国的想象，也能成为它划分内部阶层的尺度。">How a society imagines another culture can become a way of ranking its own members.</span></summary>
 <div class="page"><p data-cn="在大都会博物馆看十九世纪欧洲人笔下的日本，我注意到一种不对称。画家能挑出自己迷恋的细节，拼成一个足以代表日本的形象。画中人能在多大程度上决定自己如何被看见？">At the Met, nineteenth-century European images of Japan made me notice an imbalance. Artists could select the details that fascinated them and let those details stand for a country. How much say did the people depicted have in that choice?</p>
 <p data-cn="我想起上海一些街区的“美式日常”。一份被戏称为“白人饭”的简餐，一身 Alo 或 lululemon，手里一杯咖啡。到了美国，反倒很少见到这些细节配合得那么严丝合缝。可笑的是，我竟然拿上海的版本去检验美国像不像美国。">I remembered the impeccably styled version of American life in parts of Shanghai. A spare lunch jokingly called “white people food,” an outfit from Alo or lululemon, a coffee in hand. In the US, I rarely saw the pieces fit quite so neatly. Somehow Shanghai had become my test of America’s authenticity.</p>
-<p data-cn="十九世纪的日本主义、东方主义和今天的消费文化各有其权力关系。把它们放在一起，我看清了投射怎样发生。我们先把向往的生活寄托在别处，再用这份向往去裁剪那个地方。">Japonisme, Orientalism and contemporary consumer culture have distinct histories of power. What I recognize across them is the mechanism of projection. We locate a life we desire elsewhere, then edit that place to fit the desire.</p>
+<p data-cn="十九世纪欧洲的日本主义与当代上海的消费文化有各自的权力关系。把它们并置，是为了追问同一个转折。什么时候，一件衣服开始从“那里的人这样穿”，变成“我们这里什么样的人才这样穿”？">Nineteenth-century Japonisme and contemporary consumption in Shanghai have different histories of power. I put them together to locate a shift in the question a garment prompts. When does “Is that what people wear there?” become “What kind of person wears that here?”</p><p data-cn="当人们开始凭一身搭配推断一个人的教养、收入和生活圈，衣服就有了区分阶层的用途。值得研究的是，谁有权把自己熟悉的穿法定为“有品位”。">When an outfit becomes grounds for guessing someone’s education, income or social circle, clothing can mark class boundaries. What interests me is who gets to call a familiar way of dressing “good taste.”</p>
 </div></details>
 <details id="note-shane"><summary><span class="meta" data-cn="05　《拉字至上》· Shane">05 / Shane · Point of view</span><span class="question" data-cn="Shane 对亲密关系的期待，藏在她对别人幸福的反应里。">Shane reveals what she wants from intimacy in her response to other people’s happiness.</span></summary><div class="page"><p data-cn="Shane 路过 Bette 和 Tina 家门口，一眼就看出两人刚刚在家里做了什么，顺口开了个玩笑。剪到这里就停，能看出她反应快，也很会逗朋友。">Shane walks past Bette and Tina on their doorstep, guesses what they’ve been up to and teases them. End the scene there and you see how quick she is.</p>
 <p data-cn="我把她接下来的话也留了下来。大意是，看见你们在一起这么久，还能让对方这么开心，我就觉得有希望。">I kept what she says next. Seeing two people still make each other that happy after so many years gives her hope.</p>
@@ -165,7 +169,13 @@ header nav{width:100%;justify-content:space-between;font-size:14px}
 <section id="curatorial" aria-labelledby="curatorial-title">
 <div class="notebook"><div><h2 id="curatorial-title" data-cn="策展项目与构想">Curatorial Projects &amp; Concepts</h2>
 <p class="meta" data-cn="个人概念方案 · 尚未展出">Independent proposals · Not yet exhibited</p></div>
-<div><p data-cn="剪视频时，我决定观众先看见什么。在展厅里，观众可以自己选路。如果把剪辑交给走进来的人，故事会怎样变化？">When I edit a film, I choose what you see first. In a gallery, you can turn left or right. What happens when the visitor makes the cut?</p></div></div>
+<div><p data-cn="一张照片让我把两样东西放在一起。一段影像让我决定它们相隔多久出现。到了展厅，我想把决定先后顺序的权利交给观众。">In a photograph I can put two things side by side. In a film I can decide how much time passes between them. In a gallery I can give visitors the choice of which to encounter first.</p></div></div>
+<div class="notebook" id="paris-study"><div><p class="meta" data-cn="视觉研究　/　巴黎 · 2026 年 7 月">Visual study　/　Paris · July 2026</p><h3 data-cn="为什么选第一张">Why I chose the first photograph</h3></div><div>
+<p data-cn="拍摄前，我已经为一组旅行照片预留了一幅画面。平板上是《梦色糕点师》里的一枚草莓挞，旁边放一枚真的。我提前存好动画画面，跑了几家甜品店找到相似的挞，又找了一张和画面颜色相近的红桌子。">Before I took the shot, I had one photograph in mind for a travel series. A strawberry tart from the anime Yumeiro Pâtissière would sit on my tablet screen beside a real one. I saved the frame, searched several pâtisseries for a matching tart and found a red table that echoed the color in the animation.</p>
+<p data-cn="第五张里，街道上正好有骑车人经过。第一张留给街景的地方少，平板和草莓挞却都看得清。我选了第一张。观众得先认出同一枚挞出现了两次，才会发现，眼前这个巴黎是照着动画找出来的。">In the fifth shot, a cyclist passed through the Paris street behind the table. The first gave less room to the street and a clearer view of both tarts. I chose the first. Only once you see the tart twice can you tell that I used an animated Paris as a map to the real one.</p>
+<p data-cn="做 Jenny 的人物志时，我把她给演员讲戏和她失去导演席后的表现放在同一条时间线上。两段素材之间隔着一次权力的变化，观众也有了分别判断她的才华和她对作品的感情的依据。">In my study of Jenny, I put her work with actors alongside her conduct after she loses the director’s chair. A shift in power separates the sequences. Seeing both gives viewers grounds to judge her talent and her commitment to the film separately.</p>
+<a href="#note-jenny" data-cn="读 Jenny 的四章结构 ↗">Read the four-part Jenny study ↗</a>　<a href="#note-projection" data-cn="从大都会到上海 ↗">From the Met to Shanghai ↗</a>
+</div></div>
 <div class="journal">
 <details id="concept-memory">
 <summary><svg viewBox="0 0 360 200" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="360" height="200" fill="#1d3938"/><circle cx="135" cy="100" r="82" fill="#cb754e"/><circle cx="225" cy="100" r="82" fill="#b7c8b7"/><path fill="#f8dcab" d="M180 31.4a82 82 0 0 1 0 137.2 82 82 0 0 1 0-137.2"/><path stroke="#1d3938" stroke-width="2" fill="none" d="M146 200V65h68v135M163 200V92h34v108M180 119v81"/></svg>
@@ -178,7 +188,7 @@ header nav{width:100%;justify-content:space-between;font-size:14px}
 <h3  data-cn="离开展厅前">At the exit</h3><p  data-cn="我想把这件装置和《人工智能》里大卫与母亲共度的最后一天放在一起看。观众可以走两遍，故事里的人却只能经历一次。这会怎样改变我们对那一天的感受？">I would pair this installation with a reading of the last day in A.I. Artificial Intelligence. What changes when a moment can happen only once, even if a visitor can walk through it twice?</p>
 <a href="#film-arrival" data-cn="观看《降临》里的这次剪辑 ↗">Watch the cut in Arrival ↗</a>
 </div></details>
-<details id="concept-women">
+<details id="concept-women" open>
 <summary><svg viewBox="0 0 360 200" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="360" height="200" fill="#ead7ba"/><path fill="#af5038" transform="translate(25 0)" d="M0 200V82a38 38 0 0 1 76 0l9 20-12 4q1 28-26 25v20l29 20v29Z"/><path fill="#653a40" transform="translate(102 0)" d="M0 200V82a38 38 0 0 1 76 0l9 20-12 4q1 28-26 25v20l29 20v29Z"/><path fill="#284743" transform="translate(179 0)" d="M0 200V82a38 38 0 0 1 76 0l9 20-12 4q1 28-26 25v20l29 20v29Z"/><path fill="#be8856" transform="translate(256 0)" d="M0 200V82a38 38 0 0 1 76 0l9 20-12 4q1 28-26 25v20l29 20v29Z"/><path stroke="#f9e9d1" stroke-width="2" d="M0 85H360"/><circle cx="235" cy="85" r="6" fill="#fff4df"/></svg>
 <span><span class="meta" data-cn="02 / 电视与人物解读">02 / Television &amp; interpretation</span>
 <span class="question" data-cn="那些我们曾误解的女性">Women We Misunderstood</span>
