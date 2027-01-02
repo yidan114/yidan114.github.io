@@ -1,14 +1,10 @@
 # [Yidan Kong · View portfolio ↗](https://yidan114.github.io/)
 
-<a href="https://yidan114.github.io/#about"><img align="right" width="174" src="https://raw.githubusercontent.com/yidan114/yidan114.github.io/main/media/yidan-park.webp" alt="Yidan Kong seated under the trees"></a>
-
 **New York · Quantitative social research, film and exhibition proposals**
 
 I was born in Yining, Xinjiang, and studied quantitative methods in the social sciences at Columbia University. My projects start with things I notice, like the difference between waiting for the B train and waiting for the 1, or the way a single cut in *Arrival* changes the meaning of an embrace.
 
 [Watch my films](https://yidan114.github.io/#work) · [Explore exhibition proposals](https://yidan114.github.io/#curatorial) · [About me](https://yidan114.github.io/#about)
-
-<br clear="right">
 
 ## Film and exhibition work
 
