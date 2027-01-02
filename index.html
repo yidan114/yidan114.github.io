@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yidan Kong — Film Essays &amp; Exhibition Proposals</title>
-<meta name="description" content="Yidan Kong, based in New York. Film essays, character studies and exhibition proposals informed by social research at Columbia University.">
+<meta name="description" content="Yidan Kong’s film essays and exhibition proposals. Explore character studies, notes on looking, and a solo video workflow with ChatGPT and Codex.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Yidan Kong · Films &amp; Curatorial Concepts">
 <meta property="og:description" content="Video essays and exhibition proposals on memory, character and opportunity in New York. Mandarin with English subtitles.">
@@ -60,6 +60,18 @@ header nav{width:100%;justify-content:space-between;font-size:14px}
 #process .route-map{border-block:1px solid var(--hair);padding:18px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 6px;margin-bottom:34px}
 #process .route-map a{border:0;color:var(--ink)}#process .route-map a:hover,#process .route-map a:last-child,#process .route-map span{color:var(--rust)}
 @media(max-width:800px){#process .route-map{justify-content:start;gap:8px;font-size:14px}}
+.entry-points,#edit-arrival{display:grid;grid-template-columns:1fr 1fr;gap:5%;margin:0 0 clamp(28px,3vw,48px)}
+.entry-points article,#edit-arrival{border-top:1px solid var(--hair);padding-top:18px}
+.entry-points article{display:flex;flex-direction:column;align-items:flex-start}
+.entry-points .meta,#edit-arrival .meta{color:var(--rust)}
+.entry-points p{font:clamp(19px,1.6vw,26px)/1.38 var(--serif);margin:10px 0 16px;text-wrap:pretty}
+.entry-points a,#edit-arrival a{display:inline-block;margin-top:auto;color:var(--rust);font-size:14px;border-bottom:1px solid}
+#edit-arrival{grid-template-columns:38% 1fr;gap:4%;scroll-margin-top:24px}
+#edit-arrival h3{font-size:clamp(26px,2.4vw,38px);line-height:1.2;margin:12px 0 20px}
+#edit-arrival p{font-size:16px;line-height:1.65;max-width:63ch}
+#edit-arrival p+p{margin-top:.8em}
+:lang(zh) .entry-points p,:lang(zh) #edit-arrival p{line-height:1.65}
+@media(max-width:760px){.entry-points,#edit-arrival{grid-template-columns:1fr;gap:22px}.entry-points p{font-size:18px;margin:6px 0 9px}}
 </style>
 </head><body>
 <header><a class="brand" href="#top">Yidan Kong</a><nav><a href="#essays" data-cn="手记">Notes</a><a href="#process" data-cn="流程">Process</a><a href="#work" data-cn="影像">Films</a><a href="#curatorial" data-cn="策展">Curatorial</a><a href="#about" data-cn="关于我">About</a><a href="mailto:kongyidan1@gmail.com" data-cn="联系 ↗">Contact ↗</a><button id="language">中文</button></nav></header>
@@ -67,6 +79,14 @@ header nav{width:100%;justify-content:space-between;font-size:14px}
 <section class="lead" aria-labelledby="focus">
 <div class="meta"><i></i><span data-cn="纽约 · 影像与策展研究 · 中文原声，英文字幕">New York &nbsp; / &nbsp; Research &amp; Visual Storytelling &nbsp; / &nbsp; Mandarin with English subtitles</span></div>
 <h1 id="focus" data-cn="影像随笔与<em>策展构想</em>">Film essays <em>&amp; exhibition proposals</em></h1>
+<div class="entry-points">
+<article><span class="meta" data-cn="人物志　/　Tina">Character study　/　Tina</span>
+<p data-cn="Tina 在片场做决定，我们说她有主见。她在家里做决定，为什么我们只看见她让出了什么？">When Tina makes a decision on set, we see authority. When she makes one at home, why do we only see what she gave up?</p>
+<a href="#note-tina" data-cn="读我对 Tina 的理解 ↗">Read my take on Tina ↗</a></article>
+<article><span class="meta" data-cn="一人剧组　/　AI 协作">A crew of one　/　AI workflow</span>
+<p data-cn="我和 ChatGPT 推敲讲法，用 Codex 把改动做成能回看的版本。省下来的时间，我用来多看一遍，试试少说一句，画面能不能讲得更好。">I test different ways into a story with ChatGPT and use Codex to turn edits into cuts I can compare. The time I save buys me another pass. Can the image say more if I say less?</p>
+<a href="#edit-arrival" data-cn="看《降临》的一次修改 ↗">Inside an edit on Arrival ↗</a></article>
+</div>
 <div class="pair">
 <a class="card" href="#film-shane"><span class="still"><img src="media/shane.jpg" alt="Shane McCutcheon in The L Word"><span class="play" aria-hidden="true">▶</span></span>
 <span class="meta"><span data-cn="《拉字至上》人物分析 · 节选">Character study · The L Word</span><span>00:48</span></span>
@@ -129,6 +149,14 @@ header nav{width:100%;justify-content:space-between;font-size:14px}
 <div class="notebook"><div><h2 id="process-title" data-cn="一人剧组">A Crew of One</h2>
 <p class="meta" data-cn="我的视频工作流 · ChatGPT 与 Codex">My video workflow · ChatGPT &amp; Codex</p></div>
 <div><p data-cn="查《降临》的幕后资料时，我开始留意一场戏在编剧、导演和剪辑师手里分别要解决什么问题。做自己的视频时，我也得轮流坐到这几个位置上。最后，还有一个位置要留给观众。">Researching Arrival got me interested in what happens to a scene as it passes from writer to director to editor. Making my own videos, I take turns in each seat. I save the last one for the viewer.</p></div></div>
+<article id="edit-arrival" aria-labelledby="cut-heading">
+<div><span class="meta" data-cn="《降临》· 完整视频修改记录">Arrival · Full essay edit notes</span>
+<h3 id="cut-heading" data-cn="08:47，音乐先走了一步？">08:47 · Did the music move too soon?</h3>
+<a href="#note-arrival" data-cn="读这部电影给我的问题 ↗">Read the film essay notes ↗</a></div>
+<div><p data-cn="回看《降临》的长版时，我在 8 分 47 秒停了下来。那里的转折很生硬。可如果我只说“把这里剪得自然一点”，下一版要改什么，连我自己都不清楚。">Watching the full cut of my Arrival essay, I stopped at 8 minutes and 47 seconds. The transition felt abrupt. If I asked for a smoother cut, even I couldn’t have said what should change.</p>
+<p data-cn="我会先把问题拆开。上一场戏的情绪还没过去，配乐就变了吗？原片多留几秒会怎样？还是我的旁白太急着把人带到下一段了？">I break that feeling into questions. Has the music changed while we’re still taking in the last scene? What if I let the film run a few seconds longer? Is my voice hurrying us along?</p>
+<p data-cn="拿旁白来说，我可以先和 ChatGPT 试几种更短的说法，选一句交给 Codex 协助做成对照片段。音乐和画面先不动，从上一句开始听。如果同样的转折还是让我出戏，就把原来的话放回去，单独试音乐。这样每次只需要重做几秒，就能排除一种可能。">Here’s one way to test the narration. I can try shorter lines with ChatGPT, choose one and have Codex help build a preview with the picture and score unchanged. I listen from the previous line. If the transition still jars, I can restore the original voiceover and test the music alone. A few seconds of footage are enough to rule out one possibility.</p>
+</div></article>
 <div class="route-map"><a href="#step-1" data-cn="策划">Development</a><span aria-hidden="true">→</span><a href="#step-2" data-cn="研究">Research</a><span aria-hidden="true">→</span><a href="#step-3" data-cn="编剧">Writing</a><span aria-hidden="true">→</span><a href="#step-4" data-cn="导演">Direction</a><span aria-hidden="true">→</span><a href="#step-5" data-cn="剪辑与声音">Editing & sound</a><span aria-hidden="true">→</span><a href="#step-6" data-cn="观众">Audience</a><a href="#step-3" data-cn="↶ 复盘">↶ Revise</a></div><div class="flow"><div class="tools">
 <b>ChatGPT</b><p data-cn="我把还说不清的感受讲出来，和它讨论不同解释，来回改提纲和旁白。原片和采访要自己回去看，哪些话说得太满，也要自己听。">I bring it a feeling I can’t quite name. We explore different readings and revise outlines and narration. I go back to the footage and interviews and listen for where I sound more certain than I am.</p>
 <b>Codex</b><p data-cn="我用它协助制作和反复修改视频。把“这段有点怪”拆成具体的改动，先做出一版，再对照着看。这样我能在有限的时间里，多试几种讲法。">I use Codex to help produce and revise my videos. I turn “something feels off” into specific changes, make another cut and compare. Faster revisions give me time to try more than one way of telling the story.</p>
