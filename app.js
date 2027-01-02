@@ -18,7 +18,7 @@ function route(){
  if(note && !note.open){note.open=true;note.scrollIntoView()}
 
  const i=films.findIndex(f=>location.hash==='#film-'+f[0]);
- if(i<0){origin=location.hash;active='';if(dlg.open)dlg.close();video.pause();video.removeAttribute('src');video.load();document.title='Yidan Kong — Video Essays & Short Films';return}
+ if(i<0){origin=location.hash;active='';if(dlg.open)dlg.close();video.pause();video.removeAttribute('src');video.load();document.title='Yidan Kong — Film Essays & Exhibition Proposals';return}
  const f=films[i],n=f[0],next=films[n==='opening'?2:(i+1)%(films.length-1)],excerpt=n!=='columbia';
  const alt=$('#alternate');
  alt.hidden=!['opening','arrival'].includes(n);
